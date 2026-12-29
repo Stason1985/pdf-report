@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stason1985/pdf-report",
-  "description": "Верстает PDF-отчёт из Markdown, CSV или JSON: A4, встроенный шрифт с кириллицей, заголовки, списки, таблицы, многостраничная вёрстка. Только стандартная библиотека.",
+  "description": "Вёрстка PDF-отчёта из Markdown/CSV/JSON: A4, кириллица, таблицы, списки.",
   "version": "0.1.0",
   "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/pdf-report/mcp",
   "title": "PDF Report — отчёт в PDF из Markdown/CSV/JSON",
