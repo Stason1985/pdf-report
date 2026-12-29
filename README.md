@@ -19,7 +19,7 @@ npx -y skills add Stason1985/pdf-report
 - CLI: `python3 skills/pdf-report/scripts/pdf-report.py --help`
 - Оффлайн-демо: `python3 skills/pdf-report/scripts/pdf-report.py --demo`
 - MCP: `https://spru-skills-mcp.spru.run/mcp/pdf-report/mcp`
-- npm: `npx -y pdf-report-spru`
+- npm: `npx -y @szhmi/pdf-report-spru` (имя без области `pdf-report-spru` временно недоступно: лимит npm на новые имена)
 
 ## MCP-сервер
 
