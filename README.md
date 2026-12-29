@@ -21,6 +21,12 @@ npx -y skills add Stason1985/pdf-report
 - MCP: `https://spru-skills-mcp.spru.run/mcp/pdf-report/mcp`
 - npm: `npx -y pdf-report-spru`
 
+## MCP-сервер
+
+- Endpoint: `POST https://spru-skills-mcp.spru.run/mcp/pdf-report/mcp` (Streamable HTTP)
+- Авторизация: ключ не требуется; лимит 60 запросов в минуту на IP
+- Инструменты: `pdf_report_run, pdf_report_demo, pdf_report_health`
+
 ## Требования
 
 Python 3.12, стандартная библиотека. Сеть не нужна.
