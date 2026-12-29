@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Stason1985/pdf-report",
+  "description": "Верстает PDF-отчёт из Markdown, CSV или JSON: A4, встроенный шрифт с кириллицей, заголовки, списки, таблицы, многостраничная вёрстка. Только стандартная библиотека.",
+  "version": "0.1.0",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/pdf-report/mcp",
+  "title": "PDF Report — отчёт в PDF из Markdown/CSV/JSON",
+  "repository": {
+    "url": "https://github.com/Stason1985/pdf-report",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "pdf-report-spru",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx",
+      "environmentVariables": []
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/pdf-report/mcp"
+    }
+  ]
+}

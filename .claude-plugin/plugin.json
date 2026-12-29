@@ -1,0 +1,23 @@
+{
+  "name": "pdf-report",
+  "version": "0.1.0",
+  "description": "Верстает PDF-отчёт из Markdown, CSV или JSON: A4, встроенный шрифт с кириллицей, заголовки, списки, таблицы, многостраничная вёрстка. Только стандартная библиотека.",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/pdf-report",
+  "license": "MIT",
+  "keywords": [
+    "pdf-report",
+    "pdf",
+    "report",
+    "markdown",
+    "отчёт",
+    "документ",
+    "вёрстка"
+  ],
+  "skills": [
+    "./skills/pdf-report"
+  ]
+}

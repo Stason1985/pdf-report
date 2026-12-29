@@ -1,0 +1,20 @@
+{
+  "name": "io.github.Stason1985/pdf-report",
+  "version": "0.1.0",
+  "description": "Верстает PDF-отчёт из Markdown, CSV или JSON: A4, встроенный шрифт с кириллицей, заголовки, списки, таблицы, многостраничная вёрстка. Только стандартная библиотека.",
+  "title": "PDF Report — отчёт в PDF из Markdown/CSV/JSON",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/pdf-report/mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "pdf-report-spru",
+      "version": "0.1.0"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/pdf-report/mcp"
+    }
+  ]
+}

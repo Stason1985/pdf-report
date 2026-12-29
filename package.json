@@ -1,0 +1,38 @@
+{
+  "name": "pdf-report-spru",
+  "version": "0.1.0",
+  "description": "Верстает PDF-отчёт из Markdown, CSV или JSON: A4, встроенный шрифт с кириллицей, заголовки, списки, таблицы, многостраничная вёрстка. Только стандартная библиотека.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pdf-report",
+    "pdf",
+    "report",
+    "markdown",
+    "отчёт",
+    "документ",
+    "вёрстка"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/pdf-report/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/pdf-report.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "pdf-report-spru": "skills/pdf-report/scripts/pdf-report.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
